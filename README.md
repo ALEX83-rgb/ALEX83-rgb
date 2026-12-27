@@ -1,12 +1,12 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00ff9c,100:0d1117&height=260&section=header&text=JAINAM%20SHAH&fontSize=70&fontColor=00ff9c&animation=twinkling&fontAlignY=38&desc=%5B%20DFIR%20%C2%B7%20SOC%20%C2%B7%20NETWORK%20SECURITY%20%5D&descAlignY=60&descSize=20" />
+﻿<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00ff9c,100:0d1117&height=260&section=header&text=JAINAM%20SHAH&fontSize=70&fontColor=00ff9c&animation=twinkling&fontAlignY=38&desc=%5B%20DFIR%20%C2%B7%20SOC%20%C2%B7%20NETWORK%20%26%20CLOUD%20SECURITY%20%5D&descAlignY=60&descSize=20" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=00FF9C&background=0D111700&center=true&vCenter=true&width=820&height=50&lines=%3E+INITIALIZING+ANALYST+PROFILE...;%3E+Detect+%E2%86%92+Investigate+%E2%86%92+Contain+%E2%86%92+Document;%3E+Hunting+persistence+in+Windows+startup+artifacts;%3E+Building+zero-trust+VPN+tunnels+with+WireGuard;%3E+STATUS%3A+AVAILABLE+FOR+INTERNSHIP+%F0%9F%9F%A2)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=00FF9C&background=0D111700&center=true&vCenter=true&width=820&height=50&lines=%3E+INITIALIZING+ANALYST+PROFILE...;%3E+Detect+%E2%86%92+Investigate+%E2%86%92+Contain+%E2%86%92+Document;%3E+Hunting+persistence+in+Windows+startup+artifacts;%3E+Building+zero-trust+VPN+tunnels+with+WireGuard;%3E+Hardening+AWS+IAM%2C+VPC+%26+Cloud+Security+labs;%3E+STATUS%3A+AVAILABLE+FOR+INTERNSHIP+%F0%9F%9F%A2)](https://git.io/typing-svg)
 
 ![Visitors](https://komarev.com/ghpvc/?username=ALEX83-rgb&label=CASE+FILE+VIEWS&color=00ff9c&style=for-the-badge&labelColor=0d1117)
 ![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00ff9c?style=for-the-badge&labelColor=0d1117)
-![Clearance](https://img.shields.io/badge/ROLE-SOC_%7C_DFIR_TRAINEE-00ff9c?style=for-the-badge&labelColor=0d1117)
+![Clearance](https://img.shields.io/badge/ROLE-CYBER_%7C_CLOUD_SECURITY_TRAINEE-00ff9c?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
@@ -16,7 +16,7 @@
 ║  SUBJECT    : Jainam Shah                                            ║
 ║  BASE       : Ahmedabad, Gujarat, India                              ║
 ║  EDUCATION  : B.Sc. Cyber Security, Indus University (exp. 2027)    ║
-║  MISSION    : SOC / Blue Team  ·  Digital Forensics & IR             ║
+║  MISSION    : Network Security · Cloud Security (AWS) · SOC & DFIR   ║
 ║  CLASS      : Internship / Trainee                                   ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
@@ -32,12 +32,14 @@ jainam@dfir-lab:~$ ./load_profile.sh
 [ OK ] Loaded module: evidence_handling            (order of volatility, chain of custody)
 [ OK ] Loaded module: windows_persistence_hunting  (Run keys, tasks, services)
 [ OK ] Loaded module: network_defense              (iptables, WireGuard, tcpdump)
+[ OK ] Loaded module: cloud_security_aws           (IAM, VPC, GuardDuty, CloudTrail)
+[ OK ] Loaded module: devsecops_and_iac            (Docker, ECS/EKS, Terraform, CI/CD)
 [ OK ] Loaded module: mitre_attack_mapping
 [WARN] Curiosity level: CRITICAL
 [ OK ] Ready for deployment.
 ```
 
-I learn security by **building realistic labs, breaking them on purpose, and writing up reproducible defenses.** Hands-on in network security, Linux administration, firewalls, packet analysis and Windows persistence investigation.
+I learn security by **building realistic labs, breaking them on purpose, and writing up reproducible defenses.** Hands-on in network security, AWS cloud security, Linux administration, firewalls, packet analysis, DevSecOps, and Windows persistence investigation.
 
 ---
 
@@ -111,6 +113,9 @@ flowchart LR
 
 <div align="center">
 
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=00ff9c)
+![Terraform](https://img.shields.io/badge/Terraform-0d1117?style=for-the-badge&logo=terraform&logoColor=00ff9c)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff9c)
 ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00ff9c)
 ![Windows](https://img.shields.io/badge/Windows-0d1117?style=for-the-badge&logo=windows&logoColor=00ff9c)
 ![Kali](https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00ff9c)
@@ -125,13 +130,18 @@ flowchart LR
 
 | Domain | Capabilities |
 |---|---|
+| ☁️ **Cloud Platform (AWS)** | EC2, S3, IAM, VPC, EBS, EFS, Lambda, RDS, DynamoDB, API Gateway, Route 53, CloudFront, Global Accelerator, EventBridge, AWS Backup, Athena, Glue, AWS Organizations, Systems Manager (SSM) |
+| 🔐 **Cloud Security & IAM** | IAM Policies, Least Privilege Access, MFA, AWS STS, IAM Federation & SSO, Permissions Boundaries, IMDSv2 Hardening, Security Hub, Amazon Inspector, GuardDuty, KMS, Secrets Manager, WAF, Shield, Data Encryption, Cloud Security Auditing, Misconfiguration Assessment, Privilege Escalation Analysis |
+| 🌍 **AWS Networking** | VPC, Public/Private Subnets, Security Groups, Network ACLs, Internet Gateway, Route Tables, VPN, VPC Flow Logs, AWS PrivateLink, AWS Transit Gateway |
+| 📡 **Monitoring & Response** | Amazon CloudWatch, AWS CloudTrail, AWS Config, Log Analysis, Threat Detection, Incident Response, Network Monitoring, Incident Investigation Basics |
+| ⚙️ **DevSecOps, Containers & IaC** | Docker, Amazon ECS, Amazon EKS, AWS CloudFormation, Terraform (CloudGoat labs), AWS CodePipeline, AWS CodeBuild, AWS CodeDeploy, CI/CD Security, IaC Security |
+| ⚔️ **Cloud Offensive & Audit Tools** | Pacu, CloudGoat, Prowler, Principal Mapper (PMapper), Stratus Red Team, TruffleHog, AWS CLI |
 | 🧬 **DFIR** | Incident response lifecycle (NIST SP 800-61), order of volatility, chain of custody, evidence preservation, triage, timeline analysis, IOCs, persistence techniques |
 | 🪟 **Windows Forensics** | Registry Run/RunOnce, Startup folders, Scheduled Tasks, Services, Windows Event Logs, basic artifact analysis |
-| 🎯 **Threat Frameworks** | MITRE ATT&CK (Persistence), Cyber Kill Chain, threat intelligence fundamentals, threat hunting basics |
-| 📡 **SOC / Monitoring** | Network monitoring, log review, alert triage fundamentals, incident investigation basics, incident documentation |
+| 🎯 **Threat & Offensive Security** | Offensive Cloud Security, Vulnerability Assessment, Cloud Penetration Testing Fundamentals, Secret Scanning, IAM Privilege Escalation Testing, Misconfiguration Remediation, MITRE ATT&CK, Cyber Kill Chain, Threat Intelligence Fundamentals |
 | 🔥 **Network Security** | Firewall configuration, iptables, traffic filtering, WireGuard VPN, traffic inspection |
 | 🔌 **Networking** | TCP/IP, DNS, DHCP, VLANs, OSPF, IP addressing, routing and switching |
-| 🛠️ **Tools** | Wireshark, tcpdump, Cisco Packet Tracer, Docker, WireGuard |
+| 💻 **Programming & Tools** | Python, JSON, YAML · Wireshark, tcpdump, Cisco Packet Tracer, Docker, WireGuard |
 
 ---
 
@@ -151,7 +161,7 @@ flowchart LR
 
 ## `[06]` CURRENT MISSION
 
-- 🎯 Seeking a **Cybersecurity Internship / SOC Trainee** role to build practical detection and investigation skills in a security operations team
+- 🎯 Seeking a **Cybersecurity, Network Security, or Cloud Security Internship / Trainee** role to build practical detection, hardening, and investigation skills
 - 🛰️ Building **DigiRakshak**, a scam-awareness and fraud-response platform
 - 📝 Documenting every lab so anyone can reproduce it
 
