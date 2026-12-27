@@ -162,7 +162,6 @@ flowchart LR
 ## `[06]` CURRENT MISSION
 
 - 🎯 Seeking a **Cybersecurity, Network Security, or Cloud Security Internship / Trainee** role to build practical detection, hardening, and investigation skills
-- 🛰️ Building **DigiRakshak**, a scam-awareness and fraud-response platform
 - 📝 Documenting every lab so anyone can reproduce it
 
 ---
